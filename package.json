@@ -1,0 +1,28 @@
+{
+  "name": "deptstock-department-inventory-system",
+  "version": "1.0.0",
+  "description": "DeptStock – Department Inventory Management System (MCA Case Study #43)",
+  "private": true,
+  "scripts": {
+    "server": "cd server && npm start",
+    "server:dev": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "seed": "cd server && npm run seed",
+    "test": "cd server && npm test",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "inventory",
+    "department-management",
+    "mern-stack",
+    "threejs",
+    "react-three-fiber",
+    "mongodb",
+    "express",
+    "react",
+    "vite"
+  ],
+  "author": "DeptStock Team",
+  "license": "MIT"
+}
